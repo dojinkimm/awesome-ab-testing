@@ -105,6 +105,7 @@ Collection of AB Testing related articles
 
 - [A/B 테스트에서 의미있는 효과 기준 (MDE)을 설정하는 방법](https://jhk0530.medium.com/a-b-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%97%90%EC%84%9C-%EC%9D%98%EB%AF%B8%EC%9E%88%EB%8A%94-%ED%9A%A8%EA%B3%BC-%EA%B8%B0%EC%A4%80-mde-%EC%9D%84-%EC%84%A4%EC%A0%95%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95-63ab65b37cb4)
 - [Bayesian AB Test](https://assaeunji.github.io/bayesian/2020-03-02-abtest/)
+- [A/B Testing Case Studies from Company Engineering Blogs](https://effectsize.io/cases/ab-testing/)
 
 
 ## AB Testing Tools
